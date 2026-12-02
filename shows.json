@@ -1,7 +1,27 @@
 {
-  "updated": "2026-11-04T17:18:32.117Z",
+  "updated": "2026-12-02T06:59:17.586Z",
   "source": "https://www.concertarchives.org/bands/exoplasm",
   "shows": [
+    {
+      "date": "2027-03-13",
+      "title": "(hed) p.e. / Primer 55 / Exoplasm",
+      "tour": "Still Broke In Amerika Anniversary Tour",
+      "bands": null,
+      "venue": null,
+      "location": null,
+      "upcoming": true,
+      "url": "https://www.concertarchives.org/concerts/primer-55-hed-p-e-exoplasm"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Smile Empty Soul / Exoplasm / Makes My Blood Dance",
+      "tour": "Doomsday Tour",
+      "bands": null,
+      "venue": null,
+      "location": null,
+      "upcoming": true,
+      "url": "https://www.concertarchives.org/concerts/doomsday-tour--15721466"
+    },
     {
       "date": "2026-10-24",
       "title": "Flaw / Exoplasm",
